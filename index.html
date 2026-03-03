@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BigChange | CK International Partnership Proposal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #1f2937;
+        }
+        .standalone-section {
+            background-color: #f3f4f6; /* Light grey background */
+            border-radius: 8px;
+            padding: 40px;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+        .bubble-box {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .btn-action {
+            background-color: #00A3E0;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            display: inline-block;
+            text-align: center;
+        }
+        .btn-action:hover {
+            background-color: #0082b3;
+            transform: translateY(-1px);
+        }
+        /* Video Container for Meeting Embeds (Iframes) */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #000;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        /* Video Thumbnail Styling for Success Section */
+        .video-thumbnail {
+            position: relative;
+            cursor: pointer;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease;
+            background: #000;
+        }
+        .video-thumbnail:hover {
+            transform: scale(1.02);
+        }
+        .video-thumbnail img {
+            width: 100%;
+            height: auto;
+            display: block;
+            opacity: 0.9;
+        }
+        /* YouTube-style Play Button overlay */
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 68px;
+            height: 48px;
+            background-color: rgba(255, 0, 0, 0.9);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+            transition: background-color 0.2s ease;
+        }
+        .video-thumbnail:hover .play-button {
+            background-color: rgba(255, 0, 0, 1);
+        }
+        .play-button::after {
+            content: "";
+            width: 0;
+            height: 0;
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            border-left: 18px solid white;
+            margin-left: 4px;
+        }
+        /* Case Study Cards */
+        .case-study-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .case-study-image {
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-6xl mx-auto">
+        
+        <!-- Section 1: Document Banner -->
+        <div class="standalone-section flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <h1 class="text-4xl font-extrabold text-gray-900">Partnership Proposal</h1>
+                <p class="text-xl text-gray-600 mt-2">Prepared for CK International</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-6">
+                <img src="https://cdn.prod.website-files.com/652cf498161daabd6b40ba1b/67ab22b71528288604bc325e_BigChange-Horz_RGB_EnergyBlue.svg" alt="BigChange Logo" class="h-10">
+                <div class="h-12 w-px bg-gray-300 hidden md:block"></div>
+                <img src="https://www.letsrecycle.com/wp-content/uploads/2022/05/CK-NEW-LOGO-300x211.jpeg" alt="CK International Logo" class="h-16 object-contain">
+            </div>
+        </div>
+
+        <!-- Section 2: Summary of our call -->
+        <div class="standalone-section">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 border-b pb-2 border-gray-300">A summary of our call</h2>
+            <div class="space-y-4 text-lg leading-relaxed mb-8 max-w-4xl mx-auto">
+                <p>
+                    It was a pleasure meeting with the team at CK International to explore how BigChange can support your international field based operation. Our discussions centred on moving away from disconnected systems towards a unified field operation that provides absolute visibility and control.
+                </p>
+                <p>
+                    Our conversations covered a lot of ground, focusing on ensuring you invested in a clear and comprehensive system to manage your varied and multi-faceted workload. I believe during the sessions, we have established clear alignment between your operation and our offering.
+                </p>
+                <p>
+                    You can find the full recordings of our meeting below.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 gap-12 mb-4 max-w-5xl mx-auto">
+                <div class="space-y-4">
+                    <h3 class="font-bold text-xl text-gray-800">First Meeting: Operational Introduction</h3>
+                    <div class="video-wrapper">
+                        <iframe src="https://copilot.clari.com/guest/sharedCall/699ef04402ced57395fc753b?callId=c8e50f87-28fc-4df7-a34f-4168b4c00bf0&callTitle=CK%20International" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="font-bold text-xl text-gray-800">Second Meeting: Advanced Scheduling & Workflows</h3>
+                    <div class="video-wrapper">
+                        <iframe src="https://copilot.clari.com/guest/sharedCall/69a712731111a56f0848d243?callId=13241858-ca88-41b8-99d4-a80a5a705b4c&callTitle=BigChange%20%2F%20CK%20International%20-%20Second%20Meeting" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3: Pain Points & The BigChange Solution -->
+        <div class="standalone-section">
+            <h2 class="text-2xl font-bold mb-8 text-gray-800 border-b pb-2 border-gray-300">Pain Points & The BigChange Solution</h2>
+            
+            <div class="space-y-6">
+                <!-- Header Row -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <h3 class="text-sm font-bold text-red-500 uppercase tracking-widest">The Problems</h3>
+                    <h3 class="text-sm font-bold text-emerald-500 uppercase tracking-widest hidden md:block">The Solutions</h3>
+                </div>
+
+                <!-- Pair 1 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bubble-box border-l-4 border-red-500 h-full">
+                        <h4 class="font-bold text-gray-900 mb-1">Disconnected Systems</h4>
+                        <p class="text-sm text-gray-600">Currently managing field operations across Zoho, Business Central, and spreadsheets, leading to data silos and manual entry errors.</p>
+                    </div>
+                    <div class="bubble-box border-l-4 border-emerald-500 h-full">
+                        <h4 class="font-bold text-gray-900 mb-1">A Unified Ecosystem</h4>
+                        <p class="text-sm text-gray-600">Bring CRM, scheduling, and finance into one hub. Our robust API bridges the gap with Business Central for real-time inventory and costing.</p>
+                    </div>
+                </div>
+
+                <!-- Pair 2 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bubble-box border-l-4 border-red-500 h-full">
+                        <h4 class="font-bold text-gray-900 mb-1">Scheduling and Planning headaches</h4>
+                        <p class="text-sm text-gray-600">Managing a dynamic international team without clear visibility of engineer availability, skillsets, or live geographical locations.</p>
+                    </div>
+                    <div class="bubble-box border-l-4 border-emerald-500 h-full">
+                        <h4 class="font-bold text-gray-900 mb-1">Data driven scheduling</h4>
+                        <p class="text-sm text-gray-600">Intuitively match the right engineer to the right job based on location, skillset, and availability at a click of a button with our live overview.</p>
+                    </div>
+                </div>
+
+                <!-- Pair 3 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bubble-box border-l-4 border-red-500 h-full">
+                        <h4 class="font-bold text-gray-900 mb-1">Inability to track multi-day jobs</h4>
+                        <p class="text-sm text-gray-600">Lack of a centralised way to view progress and financial health for complex, multi-day installations across different countries.</p>
+                    </div>
+                    <div class="bubble-box border-l-4 border-emerald-500 h-full">
+                        <h4 class="font-bold text-gray-900 mb-1">Clean 'Group' Folders</h4>
+                        <p class="text-sm text-gray-600">A dedicated folder showing every task associated with a project. Accompanying financials are collated and reported live for instant visibility.</p>
+                    </div>
+                </div>
+
+                <!-- Pair 4 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bubble-box border-l-4 border-red-500 h-full">
+                        <h4 class="font-bold text-gray-900 mb-1">Variable Data Quality</h4>
+                        <p class="text-sm text-gray-600">Engineer reporting is subjective; missing evidence for site damage or maintenance tasks leads to billing disputes and lost revenue.</p>
+                    </div>
+                    <div class="bubble-box border-l-4 border-emerald-500 h-full">
+                        <h4 class="font-bold text-gray-900 mb-1">Standardised Workflows</h4>
+                        <p class="text-sm text-gray-600">Customisable worksheets enforce the capture of GPS-stamped photos, risk assessments, and barcodes before a job can be closed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4: Our Commitment -->
+        <div class="standalone-section">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 border-b pb-2 border-gray-300">Our Commitment to your success: UK based partnership</h2>
+            <div class="space-y-6 text-gray-700 leading-relaxed mb-10 text-lg max-w-4xl mx-auto">
+                <p>At BigChange, we believe in a partnership, not just a sale. This is why we have a dedicated UK-based support team and host monthly customer success events.</p>
+                <p>Our UK-based customer support is a key differentiator. You will always speak to a BigChange employee in Leeds, with our lines manned 24/7. This means no lengthy waits or call centre delays; our team is there to help your technicians on-site and ensure your business runs smoothly, giving you peace of mind.</p>
+                <p>We host regular, in person, customer success events in our Leeds offices. They offer a unique opportunity to network with other businesses in your industry, gain valuable insights, and collaborate with our team to shape the future of our product roadmap. It's not just a software solution; it's a community dedicated to continuous improvement. See some of the highlights from our events below:</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="space-y-2">
+                    <div class="video-thumbnail" onclick="window.open('https://www.youtube.com/watch?v=BkQMz8lV56o', '_blank')">
+                        <img src="https://img.youtube.com/vi/BkQMz8lV56o/maxresdefault.jpg" alt="Collaborating on our Product Roadmap">
+                        <div class="play-button"></div>
+                    </div>
+                    <p class="text-sm text-gray-500 font-medium">Collaborating on our Product Roadmap</p>
+                </div>
+                <div class="space-y-2">
+                    <div class="video-thumbnail" onclick="window.open('https://www.youtube.com/watch?v=k5fWziwuXrI', '_blank')">
+                        <img src="https://img.youtube.com/vi/k5fWziwuXrI/maxresdefault.jpg" alt="In-Person Success Events">
+                        <div class="play-button"></div>
+                    </div>
+                    <p class="text-sm text-gray-500 font-medium">In-Person Success Events at Leeds HQ</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 5: Case Studies -->
+        <div class="standalone-section">
+            <h2 class="text-2xl font-bold mb-4 text-gray-800 border-b pb-2 border-gray-300">Industry Specific Case Studies</h2>
+            <p class="text-lg mb-8 text-gray-700 leading-relaxed max-w-4xl mx-auto">Don't just take our word for it—BigChange is trusted by many businesses in your industry specifically, to help them grow and gain control. Here are some relevant success stories:</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1: GT Access -->
+                <div class="case-study-card">
+                    <div class="case-study-image" style="background-image: url('https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/66696b2dea5ea051ecd18ece_664617b362c17ea29b3ec048_1200pix_gt_dsc01887.jpg%2520main.avif');"></div>
+                    <div class="p-6 flex-grow flex flex-col items-center">
+                        <h4 class="font-bold text-gray-900 mb-4 leading-tight">GT Access achieves new heights in job management using BigChange</h4>
+                        <div class="mt-auto w-full">
+                            <a href="https://www.bigchange.com/success-stories/gtaccess-achieves-new-heights-in-job-management-using-bigchange" target="_blank" class="btn-action w-full text-sm">View Full Article</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2: AFI Group -->
+                <div class="case-study-card">
+                    <div class="case-study-image" style="background-image: url('https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/67d968feecf125181f9eb6b1_AFI%20Group.jpeg');"></div>
+                    <div class="p-6 flex-grow flex flex-col items-center">
+                        <h4 class="font-bold text-gray-900 mb-4 leading-tight">BigChange mobile technology lifts productivity for AFI Group</h4>
+                        <div class="mt-auto w-full">
+                            <a href="https://www.bigchange.com/success-stories/bigchange-mobile-technology-lifts-productivity-for-afi-group" target="_blank" class="btn-action w-full text-sm">View Full Article</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3: Sunbelt Rentals -->
+                <div class="case-study-card">
+                    <div class="case-study-image" style="background-image: url('https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/67d97eceddbe6192211a1bf2_Sunbelt.webp');"></div>
+                    <div class="p-6 flex-grow flex flex-col items-center">
+                        <h4 class="font-bold text-gray-900 mb-4 leading-tight">Sunbelt Rentals transforms business with BigChange mobile technology</h4>
+                        <div class="mt-auto w-full">
+                            <a href="https://www.bigchange.com/success-stories/sunbelt-rentals-transforms-business-with-bigchange-mobile-technology" target="_blank" class="btn-action w-full text-sm">View Full Article</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 6: Value and Investment -->
+        <div class="standalone-section">
+            <h2 class="text-2xl font-bold mb-4 text-gray-800 border-b pb-2 border-gray-300">Value and Investment Proposition</h2>
+            <p class="text-lg mb-8 max-w-4xl mx-auto">Our pricing is simple, transparent, and designed to scale with your business. Below is a summary of the costs discussed:</p>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-12">
+                <div class="bubble-box flex flex-col items-center">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Fixed monthly cost</h3>
+                    <div class="text-4xl font-extrabold text-blue-600 mb-4">£200</div>
+                    <p class="text-sm text-gray-500 leading-relaxed">Covers all setup, onboarding, 24/7 UK-based support and ongoing development.</p>
+                </div>
+                <div class="bubble-box flex flex-col items-center">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Field user</h3>
+                    <div class="text-4xl font-extrabold text-blue-600 mb-4">£79</div>
+                    <p class="text-sm text-gray-500 leading-relaxed">Includes the JobWatch mobile app licence and hardwired vehicle tracking (including installation).</p>
+                </div>
+                <div class="bubble-box flex flex-col items-center">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Office user</h3>
+                    <div class="text-4xl font-extrabold text-blue-600 mb-4">£79</div>
+                    <p class="text-sm text-gray-500 leading-relaxed">Includes full access to the all the office functionality, such as scheduling, CRM, job finance, and reporting tools.</p>
+                </div>
+            </div>
+
+            <div class="text-center bg-white p-10 rounded-2xl shadow-sm border border-gray-200">
+                <p class="text-lg font-bold mb-6">To help quantify the value of bringing all these systems together, you can use our interactive Cost Savings Calculator:</p>
+                <a href="https://arabismail-cpu.github.io/costsavingscalc/" target="_blank" class="btn-action">
+                    Click here for our Cost Savings Calculator
+                </a>
+            </div>
+        </div>
+
+        <!-- Final Contact Section (Contact Card) -->
+        <div class="standalone-section flex flex-col items-center">
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-200 w-full max-w-xl">
+                <img src="https://cdn.prod.website-files.com/652cf498161daabd6b40ba1b/67ab22b71528288604bc325e_BigChange-Horz_RGB_EnergyBlue.svg" alt="BigChange Logo" class="h-10 mb-6 mx-auto">
+                <h3 class="font-bold text-xl mb-4 text-gray-900 border-b pb-2">Contact Details</h3>
+                <div class="space-y-2 text-lg">
+                    <p><span class="font-bold">Arab Ismail</span> | Account Executive</p>
+                    <p><span class="font-semibold text-gray-600">Mobile Number:</span> 07495 560046</p>
+                    <p><span class="font-semibold text-gray-600">Email Address:</span> <a href="mailto:arab.ismail@bigchange.com" class="text-blue-600 font-bold">arab.ismail@bigchange.com</a></p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="text-center text-gray-400 text-sm mt-12 mb-20">
+        &copy; 2024 BigChange Limited. UK-Based Field Service Management.
+    </footer>
+
+</body>
+</html>
